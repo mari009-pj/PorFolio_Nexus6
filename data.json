@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Zaira Ferreyra",
+        "role": "Desarrollador Frontend",
+        "avatar":"https://api.dicebear.com/10.x/identicon/svg?rowVariant=oxoxo,oxxxo,xoxox,xxxxx&rowProbability=100&rowColor=e45e4d,d95c9a,e25a75&backgroundColor=e00b0b&seed=Zaira"
+  
+    },
+    {
+        "name": "Rocio Neira",
+        "role": "Diseñador UX/UI",
+        "avatar": "https://api.dicebear.com/10.x/lorelei/svg?eyebrowsVariant=variant12&eyesVariant=variant13&hairVariant=variant15&mouthVariant=sad05&glassesVariant=&beardVariant=&earringsVariant=variant03&earringsProbability=100&headVariant=variant04&hairAccessoriesVariant=&noseVariant=variant04&seed=Rocio"
+    },
+    {
+        "name": "Angeles Tapia",
+        "role": "Desarrollador Backend",
+        "avatar": "https://api.dicebear.com/10.x/lorelei/svg?beardProbability=0&earringsProbability=0&eyebrowsVariant=variant07&eyesVariant=variant16&frecklesProbability=91&glassesVariant=variant01&glassesProbability=53&hairVariant=variant36,variant40,variant41,variant42,variant43,variant44,variant45,variant46,variant47,variant48&hairAccessoriesProbability=100&noseVariant=variant01,variant02,variant06&skinColor=f7d52b&seed=Angeles"
+    },
+    {
+        "name": "Milena Gomez",
+        "role": "Desarrollador Frontend",
+        "avatar":"https://api.dicebear.com/10.x/lorelei/svg?seed=milena"
+    },
+    {
+        "name": "Marianela Nieto",
+        "role": "Desarrollador Frontend",
+        "avatar":"https://api.dicebear.com/10.x/lorelei/svg?mouthVariant=happy03&beardVariant=&earringsVariant=variant03&eyebrowsVariant=variant02&eyesVariant=variant06&hairProbability=100&hairVariant=variant15&noseVariant=variant01&hairAccessoriesProbability=99&beardProbability=100&earringsProbability=100&seed=xr1wxfvp"
+
+    },
+    {
+        "name": "Mia Brizuela",
+        "role": "Desarrollador Frontend",
+        "avatar":"https://api.dicebear.com/10.x/glass/svg?seed=Mia"
+    }
+    
+]
+    
+
